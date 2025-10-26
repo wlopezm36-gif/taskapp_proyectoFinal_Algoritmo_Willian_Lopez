@@ -1,0 +1,39 @@
+# CodeIgniter 4 - Archivos de sistema
+/writable/logs/*
+/writable/cache/*
+/writable/session/*
+/writable/uploads/*
+!/writable/.gitkeep
+
+# Entorno
+.env
+.env.*
+!.env.example
+
+# Composer
+/vendor/
+/composer.phar
+composer.lock
+
+# Archivos de build
+/builds
+
+# Sistema
+.DS_Store
+.htaccess
+Thumbs.db
+
+# Logs de PHP
+php_errorlog
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos temporales
+*.tmp
+*.temp
+	
+
